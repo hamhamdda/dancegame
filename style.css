@@ -435,6 +435,7 @@ body {
 .commentary-bubble p {
   font-size: 0.88rem; line-height: 1.55; color: var(--text-primary);
   font-family: 'Noto Sans KR', sans-serif; font-weight: 400;
+  white-space: pre-line;
 }
 .commentary-bubble .btn-skip { align-self: flex-end; }
 .commentary-bubble.hidden { display: none; }
