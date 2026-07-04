@@ -275,9 +275,9 @@
     playIcon.textContent = '⏸';
     playLabel.textContent = '일시정지';
 
-    // Try WAV file first, fall back to Web Speech API
-    const wavPath = `mp3/commentary_${sec.id}.wav`;
-    commentaryAudio = new Audio(wavPath);
+    // Try commentary MP3 file first, fall back to Web Speech API
+    const commentaryPath = `mp3/commentary_${sec.id}.mp3`;
+    commentaryAudio = new Audio(commentaryPath);
     commentaryAudio.onended = onCommentaryEnd;
     commentaryAudio.onerror = () => {
       // Fallback: Web Speech API
